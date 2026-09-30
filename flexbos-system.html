@@ -5,11 +5,29 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Système de colonnes avec Flexbox</title>
 	<style>
+		/* class row pour parent */
 		.row {display: flex;gap: 1rem;}
-		*{ flex: 1;}
+		.row > *{ flex: 1;}
+		/* les enfants sont de même taille */
 	</style>
 </head>
 <body>
 	
+	<main class="row">
+		<article>
+			<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Blanditiis corrupti quaerat dolores consectetur totam culpa, suscipit repellendus sapiente! Ratione vel culpa, atque accusamus dignissimos quas eveniet voluptatibus deserunt facilis nulla.</p>
+		</article>
+		<div class="row">
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas amet vitae, assumenda, corporis eos placeat nesciunt, repellendus impedit enim soluta incidunt unde iure totam pariatur? Debitis consectetur ut quibusdam magnam?</p>
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, minus architecto! Quo velit placeat id neque quia quas delectus autem corporis, recusandae magnam! Earum tempore repellat, asperiores ex officiis pariatur!</p>
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores, aperiam quaerat? Optio eligendi similique culpa non rem, nulla itaque reiciendis, cumque quidem reprehenderit quasi dolorem a esse voluptatibus asperiores quas.</p>
+		</div>
+		<section>
+			<h4>Titre</h4>
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum architecto, praesentium eum dolor aliquam odit officiis inventore repellat vero labore recusandae, nisi quae, delectus ex repellendus libero sit maxime laboriosam?</p>
+		</section>
+		
+	</main>
+
 </body>
 </html>
